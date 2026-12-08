@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Analytics } from "@vercel/analytics/react";
+import PortfolioSpotlight from "./PortfolioSpotlight";
 import {
   HashRouter,
   Routes,
@@ -168,7 +169,7 @@ function Home() {
           </div>
           </aside>
           </section>
-
+      <PortfolioSpotlight />
       <section className="section">
         <div className="section-heading">
           <div><p className="eyebrow">MY APPROACH</p><h2>Built on strong foundations.</h2></div>
